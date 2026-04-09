@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "getZakatAmount",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_wealth",
+						"type": "uint256"
+					}
+				],
+				"name": "setWealth",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/5_zakat.sol": "Zakat"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/5_zakat.sol": {
+			"keccak256": "0x899cf9bc19478cf99132f0ae98256439d70d2760537a519f2021a07ba04290e5",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3f3b255fa60b77f067d642d49f891c81047f0e5fe4394fd334d4680e680db266",
+				"dweb:/ipfs/Qmbj4chR7jFG4Zk9EhwQAXVMq7sHHMKXWGMt4nLuCe3Rmy"
+			]
+		}
+	},
+	"version": 1
+}
