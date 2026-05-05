@@ -1,0 +1,146 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "currentAsnaf",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "totalReceived",
+						"type": "uint256"
+					},
+					{
+						"internalType": "bool",
+						"name": "isRegistered",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getAsnafDetails",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "totalReceived",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "getShortReport",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "name",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "amount",
+						"type": "uint256"
+					}
+				],
+				"name": "registerAsnaf",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"details": "Smart contract for Melaka Zakat Center to store Asnaf (recipient) records on-chain.",
+			"kind": "dev",
+			"methods": {
+				"getAsnafDetails()": {
+					"details": "Returns only the name and total amount from the currentAsnaf variable.      Uses the dot (.) operator to access individual struct fields.",
+					"returns": {
+						"name": "         The recipient's name.",
+						"totalReceived": "The total amount received."
+					}
+				},
+				"getShortReport()": {
+					"details": "Generates a short human-readable report for the stored recipient.      Joins the label \"Recipient: \" with the stored name using abi.encodePacked.",
+					"returns": {
+						"_0": "A single string in the format \"Recipient: <name>\"."
+					}
+				},
+				"registerAsnaf(string,uint256)": {
+					"details": "Registers an Asnaf recipient by filling in the currentAsnaf storage.      Automatically sets isRegistered to true upon successful registration.",
+					"params": {
+						"amount": "The total amount received.",
+						"name": "The recipient's full name."
+					}
+				}
+			},
+			"stateVariables": {
+				"currentAsnaf": {
+					"details": "Publicly accessible variable that stores the current Asnaf record."
+				}
+			},
+			"title": "StructDemo",
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/6_StructDemo.sol": "StructDemo"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/6_StructDemo.sol": {
+			"keccak256": "0x1235dcd1517c66c894902ca351aabea542c836bc59c51c93af53a11c97c59d90",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://bc69bc5bd7addde28a2e7b0a20b73fe9a64e44c3381a4c1d269685804f3560dc",
+				"dweb:/ipfs/QmbzRMDm6CrijfdZ68aEYuRFHu4bCVcyATdRuDEdpqcnBn"
+			]
+		}
+	},
+	"version": 1
+}
